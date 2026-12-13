@@ -40,10 +40,11 @@
 				"windows"	"\x55\x8B\xEC\x56\x8B\x75\x10\x57\x83\xCF\xFF"
 				"linux"		"@_Z22DispatchParticleEffectPKc20ParticleAttachment_tP11CBaseEntityS0_b"
 			}
+			/* Called twice in a function that has a "object_removed" game event. Called before the event. */
 			"CBaseTrigger::PointIsWithin"
 			{
 				"library"	"server"
-				"windows"	"\x53\x8B\xDC\x83\xEC\x08\x83\xE4\xF0\x83\xC4\x04\x55\x8B\x6B\x2A\x89\x6C\x24\x2A\x8B\xEC\x81\xEC\xAC\x00\x00\x00"
+				"windows"	"\x53\x8B\xDC\x83\xEC\x08\x83\xE4\xF0\x83\xC4\x04\x55\x8B\x6B\x2A\x89\x6C\x24\x2A\x8B\xEC\x81\xEC\xBC\x00\x00\x00"
 				"linux"		"@_ZN12CBaseTrigger13PointIsWithinERK6Vector"
 			}
 			"CMultiplayRules::HaveAllPlayersSpeakConceptIfAllowed" // string --> "MVM.SentryBusterExplode"
@@ -61,7 +62,7 @@
 			"CTFGameRules::PushAllPlayersAway" // string --> "Halloween.MerasmusDiscovered" to find CMerasmus::OnRevealed, CTFGameRules::PushAllPlayersAway is called twice by this function. Look at the parameters passed to it.
 			{
 				"library"	"server"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x2C\x56\x6A\x00"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x34\x56\x6A\x00"
 				"linux"		"@_ZN12CTFGameRules18PushAllPlayersAwayERK6VectorffiP10CUtlVectorIP9CTFPlayer10CUtlMemoryIS5_iEE"				
 			}
 			"CTFPlayer::DropCurrencyPack" // string --> "mvm_sniper_headshot_currency"
