@@ -65,16 +65,16 @@
 				"windows"	"\x55\x8B\xEC\x83\xEC\x34\x56\x6A\x00"
 				"linux"		"@_ZN12CTFGameRules18PushAllPlayersAwayERK6VectorffiP10CUtlVectorIP9CTFPlayer10CUtlMemoryIS5_iEE"				
 			}
-			"CTFPlayer::DropCurrencyPack" // string --> "mvm_sniper_headshot_currency"
+			"CTFPlayer::DropCurrencyPack" // This function has 4 strings in it: item_currencypack_(small|medium|large|custom)
 			{
 				"library"	"server"
-				"windows"	"\x55\x8B\xEC\x83\xEC\x18\x57\x8B\xF9\x8B\x07"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x24\x57\x8B\xF9\x8B\x07"
 				"linux"		"@_ZN9CTFPlayer16DropCurrencyPackE17CurrencyRewards_tibP11CBasePlayer"					
 			}
 			"PointInRespawnRoom"
 			{
 				"library"	"server"
-				"windows"	"\x55\x8B\xEC\x53\x33\xDB\x56\x57"
+				"windows"	"\x55\x8B\xEC\x53\x33\xDB"
 				"linux"		"@_Z18PointInRespawnRoomPK11CBaseEntityRK6Vectorb"
 			}
 		}

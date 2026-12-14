@@ -1,0 +1,98 @@
+﻿name: Bug Report
+description: File a new bug report issue.
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: checkboxes
+    attributes:
+      label: Checks
+      description: Please confirm that you ran these steps before submitting the bug report.
+      options:
+        - label: I have updated the plugin to the latest version and the issue still persists.
+        - label: I have removed my customized configuration files and the issue still persists.
+        - label: I have done a clean install with only SM, MMS and this plugin and the issue still persists.
+        - label: I am using the original plugin and not a modified version/fork.
+
+  - type: textarea
+    id: in-mms-version
+    attributes:
+      label: 'MMS Version'
+      description: 'The Metamod: Source version.'
+      placeholder: 'The output of meta version'
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-sm-version
+    attributes:
+      label: 'SM Version'
+      description: 'The Sourcemod version.'
+      placeholder: 'The output of sm version'
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-sm-exts
+    attributes:
+      label: 'SM Extensions'
+      description: 'Sourcemod extensions loaded.'
+      placeholder: 'The output of sm exts list'
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-sm-plugins
+    attributes:
+      label: 'SM Plugins'
+      description: 'Sourcemod plugins loaded.'
+      placeholder: 'The output of sm plugins list'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: in-os
+    attributes:
+      label: 'OS'
+      description: 'Operating System used by the server.'
+      multiple: false
+      options:
+        - Windows
+        - Linux
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: in-os-ver
+    attributes:
+      label: 'OS Version'
+      description: 'Version of the operating system you are using.'
+      placeholder: 'Debian 13'
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-desc
+    attributes:
+      label: 'Description'
+      description: "Describe the bug."
+    validations:
+      required: true
+
+  - type: textarea
+    id: in-desc
+    attributes:
+      label: 'Crash reports'
+      description: "Place links to Accelerator crash reports here."
+    validations:
+      required: false
+
+  - type: upload
+    id: in-logs
+    attributes:
+      label: Upload relevant log files
+      description: "Drag and drop any relevant log files."
+    validations:
+      required: false
+      accept: ".log,.txt,.zip"
