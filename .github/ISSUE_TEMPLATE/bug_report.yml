@@ -11,6 +11,7 @@ body:
       description: Please confirm that you ran these steps before submitting the bug report.
       options:
         - label: I have updated the plugin to the latest version and the issue still persists.
+        - label: I have updated the gamedata to the latest available in the repository and the issue still persists.
         - label: I have removed my customized configuration files and the issue still persists.
         - label: I have done a clean install with only SM, MMS and this plugin and the issue still persists.
         - label: I am using the original plugin and not a modified version/fork.
