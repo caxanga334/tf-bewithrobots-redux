@@ -15,6 +15,7 @@ body:
         - label: I have removed my customized configuration files and the issue still persists.
         - label: I have done a clean install with only SM, MMS and this plugin and the issue still persists.
         - label: I am using the original plugin and not a modified version/fork.
+        - label: I am running this plugin on dedicated server.
 
   - type: textarea
     id: in-mms-version
