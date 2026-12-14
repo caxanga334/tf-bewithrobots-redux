@@ -5,8 +5,9 @@ labels:
   - bug
 body:
   - type: checkboxes
+    id: in-checks
     attributes:
-      label: Checks
+      label: Sanity Checks
       description: Please confirm that you ran these steps before submitting the bug report.
       options:
         - label: I have updated the plugin to the latest version and the issue still persists.
@@ -81,7 +82,7 @@ body:
       required: true
 
   - type: textarea
-    id: in-desc
+    id: in-crash-reports
     attributes:
       label: 'Crash reports'
       description: "Place links to Accelerator crash reports here."
